@@ -80,6 +80,31 @@
   }
 }
 
+/* Shared spacing tokens */
+:root {
+  --space-section: 1.5rem;
+  --card-pad: 1rem;
+  --touch-min: 44px;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --space-section: 2rem;
+    --card-pad: 1.5rem;
+  }
+}
+
+@layer utilities {
+  .section-stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-section);
+  }
+  .card-pad {
+    padding: var(--card-pad);
+  }
+}
+
 /* Base custom resets */
 html, body {
   margin: 0;

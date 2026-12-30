@@ -26,7 +26,7 @@ export default function LevelFilter({ activeLevel = 'All', onSelectLevel, counts
           <button
             key={lvl.id}
             onClick={() => onSelectLevel(lvl.id)}
-            className={`shrink-0 inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 rounded-xl text-xs font-black transition-all border-2 border-black cursor-pointer ${
+            className={`shrink-0 inline-flex items-center gap-1.5 sm:gap-2 px-3 min-h-[44px] rounded-xl text-xs font-black transition-all border-2 border-black cursor-pointer ${
               isActive
                 ? 'bg-[#D4F63D] text-black shadow-[2px_2px_0px_#000]'
                 : isUserLevel

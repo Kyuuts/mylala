@@ -68,7 +68,7 @@ export default function RootLayout() {
   return (
     <div className="min-h-screen flex flex-col bg-[#D4F63D] text-black w-full max-w-full overflow-x-hidden selection:bg-black selection:text-[#D4F63D]">
       <Navbar />
-      <main className="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-4 py-4 sm:py-6 pb-28 md:pb-10 overflow-x-hidden">
+      <main className="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-8 pb-28 md:pb-10 overflow-x-hidden">
         <Outlet />
       </main>
       <footer className="py-6 text-center text-xs font-extrabold text-black mb-16 md:mb-0">
